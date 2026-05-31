@@ -1,0 +1,62 @@
+[
+  {
+    "video": "game_1.mp4",
+    "board_detection_mode": "configured_crop",
+    "localization_confidence": 1.0,
+    "moves_detected": 57,
+    "legal_moves": 57,
+    "unresolved_count": 0,
+    "castling_count": 1,
+    "promotion_count": 0,
+    "repair_pass_resolutions": 0,
+    "processing_time_seconds": 176.92
+  },
+  {
+    "video": "game_2.mp4",
+    "board_detection_mode": "configured_crop",
+    "localization_confidence": 1.0,
+    "moves_detected": 127,
+    "legal_moves": 81,
+    "unresolved_count": 46,
+    "castling_count": 1,
+    "promotion_count": 0,
+    "repair_pass_resolutions": 0,
+    "processing_time_seconds": 701.042
+  },
+  {
+    "video": "game_3.mp4",
+    "board_detection_mode": "configured_crop",
+    "localization_confidence": 1.0,
+    "moves_detected": 37,
+    "legal_moves": 28,
+    "unresolved_count": 9,
+    "castling_count": 1,
+    "promotion_count": 0,
+    "repair_pass_resolutions": 0,
+    "processing_time_seconds": 170.683
+  },
+  {
+    "video": "game_4.mp4",
+    "board_detection_mode": "configured_crop",
+    "localization_confidence": 1.0,
+    "moves_detected": 59,
+    "legal_moves": 28,
+    "unresolved_count": 31,
+    "castling_count": 1,
+    "promotion_count": 0,
+    "repair_pass_resolutions": 0,
+    "processing_time_seconds": 402.751
+  },
+  {
+    "video": "game_5.mp4",
+    "board_detection_mode": "configured_crop",
+    "localization_confidence": 1.0,
+    "moves_detected": 45,
+    "legal_moves": 22,
+    "unresolved_count": 23,
+    "castling_count": 0,
+    "promotion_count": 0,
+    "repair_pass_resolutions": 0,
+    "processing_time_seconds": 291.454
+  }
+]

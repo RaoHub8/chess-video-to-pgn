@@ -1,0 +1,2 @@
+video,board_detection_mode,localization_confidence,localization_reason,moves_detected,legal_moves,unresolved_count,castling_count,promotion_count,repair_pass_resolutions,processing_time_seconds
+game_1.mp4,configured_crop,1.0,configured crop,57,57,0,1,0,0,176.92

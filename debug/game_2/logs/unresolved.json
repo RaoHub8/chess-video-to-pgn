@@ -1,0 +1,1153 @@
+[
+  {
+    "sample_index": 72,
+    "frame_index": 10473,
+    "timestamp_seconds": 349.1,
+    "status": "ambiguous",
+    "changed_squares": [
+      "f4",
+      "d6",
+      "g4",
+      "f6"
+    ],
+    "candidate_squares": [
+      "f4",
+      "d6",
+      "g4",
+      "f6"
+    ],
+    "candidate_moves": [
+      "f4g4",
+      "f4f6"
+    ],
+    "score": 36.530328125819565,
+    "margin": 7.733937500000003,
+    "pass_name": "pass2_refined",
+    "repaired": false,
+    "rejection_reason": "multiple_legal_candidates",
+    "message": "Multiple legal moves fit the change pattern: f4g4, f4f6."
+  },
+  {
+    "sample_index": 73,
+    "frame_index": 10621,
+    "timestamp_seconds": 354.03333333333336,
+    "status": "unresolved",
+    "changed_squares": [
+      "c7",
+      "c6",
+      "f4",
+      "g4"
+    ],
+    "candidate_squares": [
+      "c7",
+      "c6",
+      "f4",
+      "g4"
+    ],
+    "candidate_moves": [
+      "f4g4"
+    ],
+    "score": -1.8519843742549469,
+    "margin": -1.8519843742549469,
+    "pass_name": "pass2_refined",
+    "repaired": false,
+    "rejection_reason": "weak_score",
+    "message": "Best legal move score was too weak: -1.85."
+  },
+  {
+    "sample_index": 74,
+    "frame_index": 10766,
+    "timestamp_seconds": 358.8666666666667,
+    "status": "unresolved",
+    "changed_squares": [
+      "g3",
+      "c7",
+      "g4",
+      "c6"
+    ],
+    "candidate_squares": [
+      "g3",
+      "c7",
+      "g4",
+      "c6"
+    ],
+    "candidate_moves": [],
+    "score": null,
+    "margin": null,
+    "pass_name": "pass2_refined",
+    "repaired": false,
+    "rejection_reason": "no_legal_candidate",
+    "message": "Visual changes did not match any legal move from the current board."
+  },
+  {
+    "sample_index": 75,
+    "frame_index": 10904,
+    "timestamp_seconds": 363.46666666666664,
+    "status": "unresolved",
+    "changed_squares": [
+      "f6",
+      "e6",
+      "g3",
+      "g4"
+    ],
+    "candidate_squares": [
+      "f6",
+      "e6",
+      "g3",
+      "g4"
+    ],
+    "candidate_moves": [],
+    "score": null,
+    "margin": null,
+    "pass_name": "pass2_refined",
+    "repaired": false,
+    "rejection_reason": "no_legal_candidate",
+    "message": "Visual changes did not match any legal move from the current board."
+  },
+  {
+    "sample_index": 80,
+    "frame_index": 11649,
+    "timestamp_seconds": 388.3,
+    "status": "unresolved",
+    "changed_squares": [
+      "g3",
+      "g5",
+      "f6",
+      "e7"
+    ],
+    "candidate_squares": [
+      "g3",
+      "g5",
+      "f6",
+      "e7"
+    ],
+    "candidate_moves": [],
+    "score": null,
+    "margin": null,
+    "pass_name": "pass2_refined",
+    "repaired": false,
+    "rejection_reason": "no_legal_candidate",
+    "message": "Visual changes did not match any legal move from the current board."
+  },
+  {
+    "sample_index": 81,
+    "frame_index": 11800,
+    "timestamp_seconds": 393.3333333333333,
+    "status": "unresolved",
+    "changed_squares": [
+      "e7",
+      "d6",
+      "g3",
+      "g5"
+    ],
+    "candidate_squares": [
+      "e7",
+      "d6",
+      "g3",
+      "g5"
+    ],
+    "candidate_moves": [],
+    "score": null,
+    "margin": null,
+    "pass_name": "pass2_refined",
+    "repaired": false,
+    "rejection_reason": "no_legal_candidate",
+    "message": "Visual changes did not match any legal move from the current board."
+  },
+  {
+    "sample_index": 83,
+    "frame_index": 12101,
+    "timestamp_seconds": 403.3666666666667,
+    "status": "unresolved",
+    "changed_squares": [
+      "d6",
+      "c7",
+      "a5",
+      "a4"
+    ],
+    "candidate_squares": [
+      "d6",
+      "c7",
+      "a5",
+      "a4"
+    ],
+    "candidate_moves": [],
+    "score": null,
+    "margin": null,
+    "pass_name": "pass2_refined",
+    "repaired": false,
+    "rejection_reason": "no_legal_candidate",
+    "message": "Visual changes did not match any legal move from the current board."
+  },
+  {
+    "sample_index": 85,
+    "frame_index": 12325,
+    "timestamp_seconds": 410.8333333333333,
+    "status": "unresolved",
+    "changed_squares": [
+      "c7",
+      "a5",
+      "b6"
+    ],
+    "candidate_squares": [
+      "c7",
+      "a5",
+      "b6"
+    ],
+    "candidate_moves": [],
+    "score": null,
+    "margin": null,
+    "pass_name": "pass2_refined",
+    "repaired": false,
+    "rejection_reason": "no_legal_candidate",
+    "message": "Visual changes did not match any legal move from the current board."
+  },
+  {
+    "sample_index": 87,
+    "frame_index": 12601,
+    "timestamp_seconds": 420.03333333333336,
+    "status": "unresolved",
+    "changed_squares": [
+      "d6",
+      "e6",
+      "d4",
+      "d5"
+    ],
+    "candidate_squares": [
+      "d6",
+      "e6",
+      "d4",
+      "d5"
+    ],
+    "candidate_moves": [],
+    "score": null,
+    "margin": null,
+    "pass_name": "pass2_refined",
+    "repaired": false,
+    "rejection_reason": "no_legal_candidate",
+    "message": "Visual changes did not match any legal move from the current board."
+  },
+  {
+    "sample_index": 88,
+    "frame_index": 12752,
+    "timestamp_seconds": 425.06666666666666,
+    "status": "unresolved",
+    "changed_squares": [
+      "c6",
+      "d6",
+      "d5",
+      "e6"
+    ],
+    "candidate_squares": [
+      "c6",
+      "d6",
+      "d5",
+      "e6"
+    ],
+    "candidate_moves": [],
+    "score": null,
+    "margin": null,
+    "pass_name": "pass2_refined",
+    "repaired": false,
+    "rejection_reason": "no_legal_candidate",
+    "message": "Visual changes did not match any legal move from the current board."
+  },
+  {
+    "sample_index": 89,
+    "frame_index": 12903,
+    "timestamp_seconds": 430.1,
+    "status": "unresolved",
+    "changed_squares": [
+      "b6",
+      "c6",
+      "d5"
+    ],
+    "candidate_squares": [
+      "b6",
+      "c6",
+      "d5"
+    ],
+    "candidate_moves": [],
+    "score": null,
+    "margin": null,
+    "pass_name": "pass2_refined",
+    "repaired": false,
+    "rejection_reason": "no_legal_candidate",
+    "message": "Visual changes did not match any legal move from the current board."
+  },
+  {
+    "sample_index": 90,
+    "frame_index": 13054,
+    "timestamp_seconds": 435.1333333333333,
+    "status": "unresolved",
+    "changed_squares": [
+      "f4",
+      "b6",
+      "e4",
+      "c6"
+    ],
+    "candidate_squares": [
+      "f4",
+      "b6",
+      "e4",
+      "c6"
+    ],
+    "candidate_moves": [],
+    "score": null,
+    "margin": null,
+    "pass_name": "pass2_refined",
+    "repaired": false,
+    "rejection_reason": "no_legal_candidate",
+    "message": "Visual changes did not match any legal move from the current board."
+  },
+  {
+    "sample_index": 91,
+    "frame_index": 13205,
+    "timestamp_seconds": 440.1666666666667,
+    "status": "unresolved",
+    "changed_squares": [
+      "b6",
+      "c6",
+      "f4",
+      "e4"
+    ],
+    "candidate_squares": [
+      "b6",
+      "c6",
+      "f4",
+      "e4"
+    ],
+    "candidate_moves": [],
+    "score": null,
+    "margin": null,
+    "pass_name": "pass2_refined",
+    "repaired": false,
+    "rejection_reason": "no_legal_candidate",
+    "message": "Visual changes did not match any legal move from the current board."
+  },
+  {
+    "sample_index": 92,
+    "frame_index": 13356,
+    "timestamp_seconds": 445.2,
+    "status": "unresolved",
+    "changed_squares": [
+      "e5",
+      "e4",
+      "b6",
+      "c6"
+    ],
+    "candidate_squares": [
+      "e5",
+      "e4",
+      "b6",
+      "c6"
+    ],
+    "candidate_moves": [],
+    "score": null,
+    "margin": null,
+    "pass_name": "pass2_refined",
+    "repaired": false,
+    "rejection_reason": "no_legal_candidate",
+    "message": "Visual changes did not match any legal move from the current board."
+  },
+  {
+    "sample_index": 93,
+    "frame_index": 13506,
+    "timestamp_seconds": 450.2,
+    "status": "unresolved",
+    "changed_squares": [
+      "d6",
+      "c6",
+      "e5",
+      "e4"
+    ],
+    "candidate_squares": [
+      "d6",
+      "c6",
+      "e5",
+      "e4"
+    ],
+    "candidate_moves": [],
+    "score": null,
+    "margin": null,
+    "pass_name": "pass2_refined",
+    "repaired": false,
+    "rejection_reason": "no_legal_candidate",
+    "message": "Visual changes did not match any legal move from the current board."
+  },
+  {
+    "sample_index": 94,
+    "frame_index": 13657,
+    "timestamp_seconds": 455.23333333333335,
+    "status": "unresolved",
+    "changed_squares": [
+      "e5",
+      "d4",
+      "d6",
+      "c6"
+    ],
+    "candidate_squares": [
+      "e5",
+      "d4",
+      "d6",
+      "c6"
+    ],
+    "candidate_moves": [],
+    "score": null,
+    "margin": null,
+    "pass_name": "pass2_refined",
+    "repaired": false,
+    "rejection_reason": "no_legal_candidate",
+    "message": "Visual changes did not match any legal move from the current board."
+  },
+  {
+    "sample_index": 95,
+    "frame_index": 13805,
+    "timestamp_seconds": 460.1666666666667,
+    "status": "unresolved",
+    "changed_squares": [
+      "f6",
+      "c6",
+      "e5",
+      "d4"
+    ],
+    "candidate_squares": [
+      "f6",
+      "c6",
+      "e5",
+      "d4"
+    ],
+    "candidate_moves": [],
+    "score": null,
+    "margin": null,
+    "pass_name": "pass2_refined",
+    "repaired": false,
+    "rejection_reason": "no_legal_candidate",
+    "message": "Visual changes did not match any legal move from the current board."
+  },
+  {
+    "sample_index": 96,
+    "frame_index": 13956,
+    "timestamp_seconds": 465.2,
+    "status": "unresolved",
+    "changed_squares": [
+      "d4",
+      "c4",
+      "f6",
+      "c6"
+    ],
+    "candidate_squares": [
+      "d4",
+      "c4",
+      "f6",
+      "c6"
+    ],
+    "candidate_moves": [],
+    "score": null,
+    "margin": null,
+    "pass_name": "pass2_refined",
+    "repaired": false,
+    "rejection_reason": "no_legal_candidate",
+    "message": "Visual changes did not match any legal move from the current board."
+  },
+  {
+    "sample_index": 97,
+    "frame_index": 14104,
+    "timestamp_seconds": 470.1333333333333,
+    "status": "unresolved",
+    "changed_squares": [
+      "f6",
+      "d6",
+      "d4",
+      "c4"
+    ],
+    "candidate_squares": [
+      "f6",
+      "d6",
+      "d4",
+      "c4"
+    ],
+    "candidate_moves": [],
+    "score": null,
+    "margin": null,
+    "pass_name": "pass2_refined",
+    "repaired": false,
+    "rejection_reason": "no_legal_candidate",
+    "message": "Visual changes did not match any legal move from the current board."
+  },
+  {
+    "sample_index": 98,
+    "frame_index": 14254,
+    "timestamp_seconds": 475.1333333333333,
+    "status": "unresolved",
+    "changed_squares": [
+      "c3",
+      "f6",
+      "c4",
+      "d6"
+    ],
+    "candidate_squares": [
+      "c3",
+      "f6",
+      "c4",
+      "d6"
+    ],
+    "candidate_moves": [],
+    "score": null,
+    "margin": null,
+    "pass_name": "pass2_refined",
+    "repaired": false,
+    "rejection_reason": "no_legal_candidate",
+    "message": "Visual changes did not match any legal move from the current board."
+  },
+  {
+    "sample_index": 99,
+    "frame_index": 14402,
+    "timestamp_seconds": 480.06666666666666,
+    "status": "unresolved",
+    "changed_squares": [
+      "b6",
+      "c6",
+      "c3",
+      "c4"
+    ],
+    "candidate_squares": [
+      "b6",
+      "c6",
+      "c3",
+      "c4"
+    ],
+    "candidate_moves": [],
+    "score": null,
+    "margin": null,
+    "pass_name": "pass2_refined",
+    "repaired": false,
+    "rejection_reason": "no_legal_candidate",
+    "message": "Visual changes did not match any legal move from the current board."
+  },
+  {
+    "sample_index": 100,
+    "frame_index": 14553,
+    "timestamp_seconds": 485.1,
+    "status": "unresolved",
+    "changed_squares": [
+      "c3",
+      "b6",
+      "c4",
+      "c6"
+    ],
+    "candidate_squares": [
+      "c3",
+      "b6",
+      "c4",
+      "c6"
+    ],
+    "candidate_moves": [],
+    "score": null,
+    "margin": null,
+    "pass_name": "pass2_refined",
+    "repaired": false,
+    "rejection_reason": "no_legal_candidate",
+    "message": "Visual changes did not match any legal move from the current board."
+  },
+  {
+    "sample_index": 101,
+    "frame_index": 14704,
+    "timestamp_seconds": 490.1333333333333,
+    "status": "unresolved",
+    "changed_squares": [
+      "d7",
+      "c6",
+      "c3",
+      "c4"
+    ],
+    "candidate_squares": [
+      "d7",
+      "c6",
+      "c3",
+      "c4"
+    ],
+    "candidate_moves": [],
+    "score": null,
+    "margin": null,
+    "pass_name": "pass2_refined",
+    "repaired": false,
+    "rejection_reason": "no_legal_candidate",
+    "message": "Visual changes did not match any legal move from the current board."
+  },
+  {
+    "sample_index": 102,
+    "frame_index": 14855,
+    "timestamp_seconds": 495.1666666666667,
+    "status": "unresolved",
+    "changed_squares": [
+      "c5",
+      "c4",
+      "c6",
+      "d7"
+    ],
+    "candidate_squares": [
+      "c5",
+      "c4",
+      "c6",
+      "d7"
+    ],
+    "candidate_moves": [],
+    "score": null,
+    "margin": null,
+    "pass_name": "pass2_refined",
+    "repaired": false,
+    "rejection_reason": "no_legal_candidate",
+    "message": "Visual changes did not match any legal move from the current board."
+  },
+  {
+    "sample_index": 103,
+    "frame_index": 15005,
+    "timestamp_seconds": 500.1666666666667,
+    "status": "unresolved",
+    "changed_squares": [
+      "d6",
+      "c6",
+      "c5",
+      "c4"
+    ],
+    "candidate_squares": [
+      "d6",
+      "c6",
+      "c5",
+      "c4"
+    ],
+    "candidate_moves": [],
+    "score": null,
+    "margin": null,
+    "pass_name": "pass2_refined",
+    "repaired": false,
+    "rejection_reason": "no_legal_candidate",
+    "message": "Visual changes did not match any legal move from the current board."
+  },
+  {
+    "sample_index": 104,
+    "frame_index": 15156,
+    "timestamp_seconds": 505.2,
+    "status": "unresolved",
+    "changed_squares": [
+      "c5",
+      "d6",
+      "d5",
+      "c6"
+    ],
+    "candidate_squares": [
+      "c5",
+      "d6",
+      "d5",
+      "c6"
+    ],
+    "candidate_moves": [],
+    "score": null,
+    "margin": null,
+    "pass_name": "pass2_refined",
+    "repaired": false,
+    "rejection_reason": "no_legal_candidate",
+    "message": "Visual changes did not match any legal move from the current board."
+  },
+  {
+    "sample_index": 105,
+    "frame_index": 15304,
+    "timestamp_seconds": 510.1333333333333,
+    "status": "unresolved",
+    "changed_squares": [
+      "b6",
+      "c6",
+      "c5",
+      "d5"
+    ],
+    "candidate_squares": [
+      "b6",
+      "c6",
+      "c5",
+      "d5"
+    ],
+    "candidate_moves": [],
+    "score": null,
+    "margin": null,
+    "pass_name": "pass2_refined",
+    "repaired": false,
+    "rejection_reason": "no_legal_candidate",
+    "message": "Visual changes did not match any legal move from the current board."
+  },
+  {
+    "sample_index": 106,
+    "frame_index": 15458,
+    "timestamp_seconds": 515.2666666666667,
+    "status": "unresolved",
+    "changed_squares": [
+      "c4",
+      "d5",
+      "b6",
+      "c6"
+    ],
+    "candidate_squares": [
+      "c4",
+      "d5",
+      "b6",
+      "c6"
+    ],
+    "candidate_moves": [],
+    "score": null,
+    "margin": null,
+    "pass_name": "pass2_refined",
+    "repaired": false,
+    "rejection_reason": "no_legal_candidate",
+    "message": "Visual changes did not match any legal move from the current board."
+  },
+  {
+    "sample_index": 108,
+    "frame_index": 15760,
+    "timestamp_seconds": 525.3333333333334,
+    "status": "unresolved",
+    "changed_squares": [
+      "g5",
+      "g1",
+      "e7",
+      "d7"
+    ],
+    "candidate_squares": [
+      "g5",
+      "g1",
+      "e7",
+      "d7"
+    ],
+    "candidate_moves": [],
+    "score": null,
+    "margin": null,
+    "pass_name": "pass2_refined",
+    "repaired": false,
+    "rejection_reason": "no_legal_candidate",
+    "message": "Visual changes did not match any legal move from the current board."
+  },
+  {
+    "sample_index": 109,
+    "frame_index": 15908,
+    "timestamp_seconds": 530.2666666666667,
+    "status": "unresolved",
+    "changed_squares": [
+      "e7",
+      "f7",
+      "g5",
+      "g1"
+    ],
+    "candidate_squares": [
+      "e7",
+      "f7",
+      "g5",
+      "g1"
+    ],
+    "candidate_moves": [],
+    "score": null,
+    "margin": null,
+    "pass_name": "pass2_refined",
+    "repaired": false,
+    "rejection_reason": "no_legal_candidate",
+    "message": "Visual changes did not match any legal move from the current board."
+  },
+  {
+    "sample_index": 110,
+    "frame_index": 16058,
+    "timestamp_seconds": 535.2666666666667,
+    "status": "unresolved",
+    "changed_squares": [
+      "c5",
+      "e7",
+      "c4",
+      "f7"
+    ],
+    "candidate_squares": [
+      "c5",
+      "e7",
+      "c4",
+      "f7"
+    ],
+    "candidate_moves": [],
+    "score": null,
+    "margin": null,
+    "pass_name": "pass2_refined",
+    "repaired": false,
+    "rejection_reason": "no_legal_candidate",
+    "message": "Visual changes did not match any legal move from the current board."
+  },
+  {
+    "sample_index": 111,
+    "frame_index": 16206,
+    "timestamp_seconds": 540.2,
+    "status": "unresolved",
+    "changed_squares": [
+      "b6",
+      "b5",
+      "c5",
+      "c4"
+    ],
+    "candidate_squares": [
+      "b6",
+      "b5",
+      "c5",
+      "c4"
+    ],
+    "candidate_moves": [],
+    "score": null,
+    "margin": null,
+    "pass_name": "pass2_refined",
+    "repaired": false,
+    "rejection_reason": "no_legal_candidate",
+    "message": "Visual changes did not match any legal move from the current board."
+  },
+  {
+    "sample_index": 112,
+    "frame_index": 16357,
+    "timestamp_seconds": 545.2333333333333,
+    "status": "unresolved",
+    "changed_squares": [
+      "c5",
+      "b6",
+      "c4",
+      "b5"
+    ],
+    "candidate_squares": [
+      "c5",
+      "b6",
+      "c4",
+      "b5"
+    ],
+    "candidate_moves": [],
+    "score": null,
+    "margin": null,
+    "pass_name": "pass2_refined",
+    "repaired": false,
+    "rejection_reason": "no_legal_candidate",
+    "message": "Visual changes did not match any legal move from the current board."
+  },
+  {
+    "sample_index": 113,
+    "frame_index": 16508,
+    "timestamp_seconds": 550.2666666666667,
+    "status": "unresolved",
+    "changed_squares": [
+      "g5",
+      "g6",
+      "c5",
+      "c4"
+    ],
+    "candidate_squares": [
+      "g5",
+      "g6",
+      "c5",
+      "c4"
+    ],
+    "candidate_moves": [],
+    "score": null,
+    "margin": null,
+    "pass_name": "pass2_refined",
+    "repaired": false,
+    "rejection_reason": "no_legal_candidate",
+    "message": "Visual changes did not match any legal move from the current board."
+  },
+  {
+    "sample_index": 114,
+    "frame_index": 16634,
+    "timestamp_seconds": 554.4666666666667,
+    "status": "unresolved",
+    "changed_squares": [
+      "g1",
+      "a1",
+      "g5",
+      "g6"
+    ],
+    "candidate_squares": [
+      "g1",
+      "a1",
+      "g5",
+      "g6"
+    ],
+    "candidate_moves": [],
+    "score": null,
+    "margin": null,
+    "pass_name": "pass2_refined",
+    "repaired": false,
+    "rejection_reason": "no_legal_candidate",
+    "message": "Visual changes did not match any legal move from the current board."
+  },
+  {
+    "sample_index": 115,
+    "frame_index": 16734,
+    "timestamp_seconds": 557.8,
+    "status": "unresolved",
+    "changed_squares": [
+      "b6",
+      "b5",
+      "g1",
+      "a1"
+    ],
+    "candidate_squares": [
+      "b6",
+      "b5",
+      "g1",
+      "a1"
+    ],
+    "candidate_moves": [],
+    "score": null,
+    "margin": null,
+    "pass_name": "pass2_refined",
+    "repaired": false,
+    "rejection_reason": "no_legal_candidate",
+    "message": "Visual changes did not match any legal move from the current board."
+  },
+  {
+    "sample_index": 116,
+    "frame_index": 16860,
+    "timestamp_seconds": 562.0,
+    "status": "unresolved",
+    "changed_squares": [
+      "d5",
+      "c4",
+      "b6",
+      "b5"
+    ],
+    "candidate_squares": [
+      "d5",
+      "c4",
+      "b6",
+      "b5"
+    ],
+    "candidate_moves": [],
+    "score": null,
+    "margin": null,
+    "pass_name": "pass2_refined",
+    "repaired": false,
+    "rejection_reason": "no_legal_candidate",
+    "message": "Visual changes did not match any legal move from the current board."
+  },
+  {
+    "sample_index": 117,
+    "frame_index": 17008,
+    "timestamp_seconds": 566.9333333333333,
+    "status": "unresolved",
+    "changed_squares": [
+      "b6",
+      "b4",
+      "c4",
+      "d5"
+    ],
+    "candidate_squares": [
+      "b6",
+      "b4",
+      "c4",
+      "d5"
+    ],
+    "candidate_moves": [],
+    "score": null,
+    "margin": null,
+    "pass_name": "pass2_refined",
+    "repaired": false,
+    "rejection_reason": "no_legal_candidate",
+    "message": "Visual changes did not match any legal move from the current board."
+  },
+  {
+    "sample_index": 118,
+    "frame_index": 17158,
+    "timestamp_seconds": 571.9333333333333,
+    "status": "unresolved",
+    "changed_squares": [
+      "a1",
+      "a6",
+      "b6",
+      "b4"
+    ],
+    "candidate_squares": [
+      "a1",
+      "a6",
+      "b6",
+      "b4"
+    ],
+    "candidate_moves": [],
+    "score": null,
+    "margin": null,
+    "pass_name": "pass2_refined",
+    "repaired": false,
+    "rejection_reason": "no_legal_candidate",
+    "message": "Visual changes did not match any legal move from the current board."
+  },
+  {
+    "sample_index": 119,
+    "frame_index": 17309,
+    "timestamp_seconds": 576.9666666666667,
+    "status": "unresolved",
+    "changed_squares": [
+      "g5",
+      "g4",
+      "a1",
+      "a6"
+    ],
+    "candidate_squares": [
+      "g5",
+      "g4",
+      "a1",
+      "a6"
+    ],
+    "candidate_moves": [],
+    "score": null,
+    "margin": null,
+    "pass_name": "pass2_refined",
+    "repaired": false,
+    "rejection_reason": "no_legal_candidate",
+    "message": "Visual changes did not match any legal move from the current board."
+  },
+  {
+    "sample_index": 120,
+    "frame_index": 17460,
+    "timestamp_seconds": 582.0,
+    "status": "unresolved",
+    "changed_squares": [
+      "e5",
+      "g5",
+      "d5",
+      "g4"
+    ],
+    "candidate_squares": [
+      "e5",
+      "g5",
+      "d5",
+      "g4"
+    ],
+    "candidate_moves": [],
+    "score": null,
+    "margin": null,
+    "pass_name": "pass2_refined",
+    "repaired": false,
+    "rejection_reason": "no_legal_candidate",
+    "message": "Visual changes did not match any legal move from the current board."
+  },
+  {
+    "sample_index": 121,
+    "frame_index": 17608,
+    "timestamp_seconds": 586.9333333333333,
+    "status": "unresolved",
+    "changed_squares": [
+      "g3",
+      "g4",
+      "e5",
+      "d5"
+    ],
+    "candidate_squares": [
+      "g3",
+      "g4",
+      "e5",
+      "d5"
+    ],
+    "candidate_moves": [],
+    "score": null,
+    "margin": null,
+    "pass_name": "pass2_refined",
+    "repaired": false,
+    "rejection_reason": "no_legal_candidate",
+    "message": "Visual changes did not match any legal move from the current board."
+  },
+  {
+    "sample_index": 122,
+    "frame_index": 17759,
+    "timestamp_seconds": 591.9666666666667,
+    "status": "unresolved",
+    "changed_squares": [
+      "e5",
+      "f5",
+      "g3",
+      "g4"
+    ],
+    "candidate_squares": [
+      "e5",
+      "f5",
+      "g3",
+      "g4"
+    ],
+    "candidate_moves": [],
+    "score": null,
+    "margin": null,
+    "pass_name": "pass2_refined",
+    "repaired": false,
+    "rejection_reason": "no_legal_candidate",
+    "message": "Visual changes did not match any legal move from the current board."
+  },
+  {
+    "sample_index": 124,
+    "frame_index": 18045,
+    "timestamp_seconds": 601.5,
+    "status": "unresolved",
+    "changed_squares": [
+      "f4",
+      "b4",
+      "f5",
+      "b5"
+    ],
+    "candidate_squares": [
+      "f4",
+      "b4",
+      "f5",
+      "b5"
+    ],
+    "candidate_moves": [],
+    "score": null,
+    "margin": null,
+    "pass_name": "pass2_refined",
+    "repaired": false,
+    "rejection_reason": "no_legal_candidate",
+    "message": "Visual changes did not match any legal move from the current board."
+  },
+  {
+    "sample_index": 125,
+    "frame_index": 18170,
+    "timestamp_seconds": 605.6666666666666,
+    "status": "unresolved",
+    "changed_squares": [
+      "g3",
+      "g2",
+      "f4",
+      "f5"
+    ],
+    "candidate_squares": [
+      "g3",
+      "g2",
+      "f4",
+      "f5"
+    ],
+    "candidate_moves": [],
+    "score": null,
+    "margin": null,
+    "pass_name": "pass2_refined",
+    "repaired": false,
+    "rejection_reason": "no_legal_candidate",
+    "message": "Visual changes did not match any legal move from the current board."
+  },
+  {
+    "sample_index": 126,
+    "frame_index": 18309,
+    "timestamp_seconds": 610.3,
+    "status": "unresolved",
+    "changed_squares": [
+      "a1",
+      "g3",
+      "a6",
+      "g2"
+    ],
+    "candidate_squares": [
+      "a1",
+      "g3",
+      "a6",
+      "g2"
+    ],
+    "candidate_moves": [],
+    "score": null,
+    "margin": null,
+    "pass_name": "pass2_refined",
+    "repaired": false,
+    "rejection_reason": "no_legal_candidate",
+    "message": "Visual changes did not match any legal move from the current board."
+  }
+]

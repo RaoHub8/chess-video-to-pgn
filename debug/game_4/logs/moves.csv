@@ -1,0 +1,60 @@
+sample_index,frame_index,timestamp_seconds,status,san,uci,score,margin,changed_squares,candidate_squares,candidate_moves,pass_name,repaired,rejection_reason,message
+0,55,1.833,accepted,d4,d2d4,63.588,63.588,d4 d2,d4 d2,d2d4,pass2_refined,false,,Accepted legal move.
+1,218,7.267,accepted,e6,e7e6,71.712,71.712,e7 e6 c2 c4,e7 e6 c2 c4,e7e6,pass2_refined,false,,Accepted legal move.
+2,286,9.533,accepted,e3,e2e3,33.848,33.848,e3 e7 e2 e6,e3 e7 e2 e6,e2e3,pass1_coarse,false,,Accepted legal move.
+3,350,11.667,accepted,Nc6,b8c6,79.494,79.494,b8 c6 e3 e2,b8 c6 e3 e2,b8c6,pass2_refined,false,,Accepted legal move.
+4,419,13.967,accepted,Nf3,g1f3,39.100,39.100,g1 b8 f3 c6,g1 b8 f3 c6,g1f3,pass2_refined,false,,Accepted legal move.
+5,476,15.867,accepted,Nf6,g8f6,63.128,63.128,f6 g8 g1 f3,f6 g8 g1 f3,g8f6,pass2_refined,false,,Accepted legal move.
+6,536,17.867,accepted,Nc3,b1c3,44.277,44.277,c3 b1 f6 g8,c3 b1 f6 g8,b1c3,pass2_refined,false,,Accepted legal move.
+7,616,20.533,accepted,g6,g7g6,66.629,66.629,g7 g6 c3 b1,g7 g6 c3 b1,g7g6,pass1_coarse,false,,Accepted legal move.
+8,682,22.733,accepted,a3,a2a3,33.605,33.605,a3 g7 a2 g6,a3 g7 a2 g6,a2a3,pass1_coarse,false,,Accepted legal move.
+9,781,26.033,accepted,Bg7,f8g7,64.128,20.853,f8 g7 a3 a2,f8 g7 a3 a2,f8g7 f8a3,pass2_refined,false,,Accepted legal move.
+10,900,30.000,accepted,Bd2,c1d2,43.996,43.996,c1 d2 f8 g7,c1 d2 f8 g7,c1d2,pass2_refined,false,,Accepted legal move.
+11,1034,34.467,accepted,O-O,e8g8,48.734,48.734,h8 f8 g8 e8 c1 d2,e8 f8 g8 h8,e8g8,pass1_coarse,false,,Accepted explicit castling pattern with valid castling rights.
+12,1123,37.433,accepted,Bd3,f1d3,28.101,28.101,h8 d3 f1 f8 e8 g8,h8 d3 f1 f8 e8 g8,f1d3,pass2_refined,false,,Accepted legal move.
+13,1240,41.333,accepted,a6,a7a6,71.127,71.127,a7 a6 f1 d3,a7 a6 f1 d3,a7a6,pass2_refined,false,,Accepted legal move.
+14,1366,45.533,unresolved,,,,,c2 a7 d1 a6,c2 a7 d1 a6,,pass2_refined,false,no_legal_candidate,Visual changes did not match any legal move from the current board.
+15,1507,50.233,unresolved,,,,,d8 e7 d1 c2,d8 e7 d1 c2,,pass2_refined,false,no_legal_candidate,Visual changes did not match any legal move from the current board.
+16,1672,55.733,accepted,h4,h2h4,43.395,43.395,h4 h2 d8 e7,h4 h2 d8 e7,h2h4,pass1_coarse,false,,Accepted legal move.
+17,1784,59.467,unresolved,,,,,d5 c4 h2 h4,d5 c4 h2 h4,,pass2_refined,false,no_legal_candidate,Visual changes did not match any legal move from the current board.
+18,1890,63.000,unresolved,,,,,c4 d3 d5,c4 d3 d5,,pass2_refined,false,no_legal_candidate,Visual changes did not match any legal move from the current board.
+19,1994,66.467,unresolved,,,,,d7 c8 d3 c4,d7 c8 d3 c4,,pass2_refined,false,no_legal_candidate,Visual changes did not match any legal move from the current board.
+20,2085,69.500,unresolved,,,,,e1 a1 c1 d1 c8 d7,e1 a1 c1 d1 c8 d7,,pass2_refined,false,no_legal_candidate,Visual changes did not match any legal move from the current board.
+21,2173,72.433,accepted,b5,b7b5,46.596,46.596,b5 b7 a1 e1 c1 d1,b5 b7 a1 e1 c1 d1,b7b5,pass2_refined,false,,Accepted legal move.
+22,2288,76.267,accepted,Bc4,d3c4,34.699,19.135,d3 c4 b7 b5,d3 c4 b7 b5,d3c4 d3b5,pass1_coarse,false,,Accepted legal move.
+23,2420,80.667,accepted,b4,b5b4,60.719,40.623,b4 b5 c4 d3,b4 b5 c4 d3,b5b4 b5c4,pass1_coarse,false,,Accepted legal move.
+24,2574,85.800,accepted,Nb1,c3b1,40.569,17.150,c3 b1 b4 b5,c3 b1 b4 b5,c3b1 c3b5,pass1_coarse,false,,Accepted legal move.
+25,2695,89.833,accepted,bxa3,b4a3,72.415,72.415,b4 a3 c3 b1,b4 a3 c3 b1,b4a3,pass2_refined,false,,Accepted legal move.
+26,2838,94.600,accepted,Nxa3,b1a3,28.399,28.399,a3 b4 b1,a3 b4 b1,b1a3,pass1_coarse,false,,Accepted legal move.
+27,2959,98.633,unresolved,,,,,f8 b8 a3 b1,f8 b8 a3 b1,,pass2_refined,false,no_legal_candidate,Visual changes did not match any legal move from the current board.
+28,3094,103.133,unresolved,,,,,h4 f8 b8 h5,h4 f8 b8 h5,,pass2_refined,false,no_legal_candidate,Visual changes did not match any legal move from the current board.
+29,3235,107.833,unresolved,,,,,b8 b6 h4 h5,b8 b6 h4 h5,,pass2_refined,false,no_legal_candidate,Visual changes did not match any legal move from the current board.
+30,3377,112.567,unresolved,,,,,g6 b8 b6 h5,g6 b8 b6 h5,,pass2_refined,false,no_legal_candidate,Visual changes did not match any legal move from the current board.
+31,3521,117.367,unresolved,,,,,f7 g6 h5,f7 g6 h5,,pass2_refined,false,no_legal_candidate,Visual changes did not match any legal move from the current board.
+32,3674,122.467,accepted,g5,g6g5,27.059,27.059,g5 f3 f7 g6,g5 f3 f7 g6,g6g5,pass1_coarse,false,,Accepted legal move.
+33,3820,127.333,unresolved,,,-4.813,-4.813,h6 h7 g5 f3,h6 h7 g5 f3,f3g5,pass2_refined,false,weak_score,Best legal move score was too weak: -4.81.
+34,3968,132.267,unresolved,,,,,g5 e4 h6 h7,g5 e4 h6 h7,,pass2_refined,false,no_legal_candidate,Visual changes did not match any legal move from the current board.
+35,4100,136.667,unresolved,,,,,f6 e4 g5,f6 e4 g5,,pass2_refined,false,no_legal_candidate,Visual changes did not match any legal move from the current board.
+36,4194,139.800,unresolved,,,,,e4 f6 d3,e4 f6 d3,,pass2_refined,false,no_legal_candidate,Visual changes did not match any legal move from the current board.
+37,4292,143.067,unresolved,,,,,g5 g6 d3 e4,g5 g6 d3 e4,,pass2_refined,false,no_legal_candidate,Visual changes did not match any legal move from the current board.
+38,4444,148.133,accepted,Bc3,d2c3,51.651,51.651,d2 c3 g5 g6,d2 c3 g5 g6,d2c3,pass1_coarse,false,,Accepted legal move.
+39,4574,152.467,accepted,Rb8,a8b8,45.610,45.610,b8 a8 d2 c3,b8 a8 d2 c3,a8b8,pass2_refined,false,,Accepted legal move.
+40,4725,157.500,unresolved,,,,,h7 e4 b8 a8,h7 e4 b8 a8,,pass2_refined,false,no_legal_candidate,Visual changes did not match any legal move from the current board.
+41,4873,162.433,unresolved,,,,,f8 g8 e4 h7,f8 g8 e4 h7,,pass2_refined,false,no_legal_candidate,Visual changes did not match any legal move from the current board.
+42,5038,167.933,accepted,Rh3,h1h3,31.983,31.983,h3 h1 f8 g8,h3 h1 f8 g8,h1h3,pass1_coarse,false,,Accepted legal move.
+43,5192,173.067,accepted,Re8,f8e8,65.985,65.985,f8 e8 h1 h3,f8 e8 h1 h3,f8e8,pass1_coarse,false,,Accepted legal move.
+44,5297,176.567,unresolved,,,,,g6 f8 c2 e8,g6 f8 c2 e8,,pass2_refined,false,no_legal_candidate,Visual changes did not match any legal move from the current board.
+45,5388,179.600,unresolved,,,,,e7 f7 c2 g6,e7 f7 c2 g6,,pass2_refined,false,no_legal_candidate,Visual changes did not match any legal move from the current board.
+46,5508,183.600,unresolved,,,,,e4 e7 g6 f7,e4 e7 g6 f7,,pass2_refined,false,no_legal_candidate,Visual changes did not match any legal move from the current board.
+47,5656,188.533,unresolved,,,,,d8 e8 g6 e4,d8 e8 g6 e4,,pass2_refined,false,no_legal_candidate,Visual changes did not match any legal move from the current board.
+48,5806,193.533,unresolved,,,,,g6 h7 d8 e8,g6 h7 d8 e8,,pass2_refined,false,no_legal_candidate,Visual changes did not match any legal move from the current board.
+49,5951,198.367,unresolved,,,,,e7 f7 h7 g6,e7 f7 h7 g6,,pass2_refined,false,no_legal_candidate,Visual changes did not match any legal move from the current board.
+50,6089,202.967,unresolved,,,,,f3 h3 e7 f7,f3 h3 e7 f7,,pass2_refined,false,no_legal_candidate,Visual changes did not match any legal move from the current board.
+51,6234,207.800,unresolved,,,,,e8 d7 h3 f3,e8 d7 h3 f3,,pass2_refined,false,no_legal_candidate,Visual changes did not match any legal move from the current board.
+52,6385,212.833,unresolved,,,,,g6 e8 d7,g6 e8 d7,,pass2_refined,false,no_legal_candidate,Visual changes did not match any legal move from the current board.
+53,6535,217.833,unresolved,,,,,e7 e8 g6,e7 e8 g6,,pass2_refined,false,no_legal_candidate,Visual changes did not match any legal move from the current board.
+54,6688,222.933,accepted,d5,d4d5,33.986,33.986,d4 e7 d5 e8,d4 e7 d5 e8,d4d5,pass1_coarse,false,,Accepted legal move.
+55,6842,228.067,accepted,exd5,e6d5,27.796,27.796,e6 d4 d5,e6 d4 d5,e6d5,pass1_coarse,false,,Accepted legal move.
+56,6963,232.100,unresolved,,,,,d5 e4 e6,d5 e4 e6,,pass2_refined,false,no_legal_candidate,Visual changes did not match any legal move from the current board.
+57,7076,235.867,unresolved,,,,,d8 c8 e4 d5,d8 c8 e4 d5,,pass2_refined,false,no_legal_candidate,Visual changes did not match any legal move from the current board.
+58,7205,240.167,unresolved,,,,,g7 c3 d8 c8,g7 c3 d8 c8,,pass2_refined,false,no_legal_candidate,Visual changes did not match any legal move from the current board.

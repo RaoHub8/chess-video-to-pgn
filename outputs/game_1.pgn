@@ -1,0 +1,12 @@
+[Event "Chess video conversion"]
+[Site "game_1.mp4"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ConversionStatus "Complete legal PGN from accepted transitions"]
+[AcceptedMoves "57"]
+
+1. e4 e6 2. Qe2 e5 3. Nf3 Nc6 4. g3 Bc5 5. Bg2 d6 6. c3 Bg4 7. h3 Be6 8. d3 f6 9. Be3 Nge7 10. Nbd2 Bxe3 11. Qxe3 O-O 12. g4 d5 13. Nb3 Qd6 14. d4 dxe4 15. Qxe4 Bd5 16. Qe3 exd4 17. Nbxd4 Nxd4 18. Qxd4 Nc6 19. Qd2 Rfe8+ 20. Kd1 Rad8 21. Kc1 Qc5 22. Re1 Rxe1+ 23. Qxe1 Nb4 24. Qe3 Bxf3 25. Bxf3 Qc4 26. Be2 Qc6 27. Bf3 Qc4 28. Be2 Qc6 29. Bf3 *
+

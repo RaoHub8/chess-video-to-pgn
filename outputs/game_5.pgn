@@ -1,0 +1,12 @@
+[Event "Chess video conversion"]
+[Site "game_5.mp4"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[ConversionStatus "Partial legal PGN; 23 unresolved transition(s) omitted"]
+[AcceptedMoves "22"]
+
+1. c4 e5 2. Nc3 b6 3. Nf3 e4 4. Nd4 e3 5. dxe3 Nc6 6. Nxc6 Bc5 7. Qb3 Nf6 8. Kd1 Qe7 9. Nd5 Nxd5 10. cxd5 d6 11. Qc3 Rf8 *
+

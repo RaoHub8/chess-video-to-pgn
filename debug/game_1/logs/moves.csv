@@ -1,0 +1,58 @@
+sample_index,frame_index,timestamp_seconds,status,san,uci,score,margin,changed_squares,candidate_squares,candidate_moves,pass_name,repaired,rejection_reason,message
+0,88,2.933,accepted,e4,e2e4,34.452,34.452,e4 e2,e4 e2,e2e4,pass1_coarse,false,,Accepted legal move.
+1,242,8.067,accepted,e6,e7e6,71.813,71.813,e7 e6 e2 e4,e7 e6 e2 e4,e7e6,pass1_coarse,false,,Accepted legal move.
+2,396,13.200,accepted,Qe2,d1e2,41.018,41.018,e2 e7 d1 e6,e2 e7 d1 e6,d1e2,pass1_coarse,false,,Accepted legal move.
+3,528,17.600,accepted,e5,e6e5,60.915,60.915,e5 e6 d1 e2,e5 e6 d1 e2,e6e5,pass1_coarse,false,,Accepted legal move.
+4,660,22.000,accepted,Nf3,g1f3,40.373,40.373,g1 f3 e5 e6,g1 f3 e5 e6,g1f3,pass1_coarse,false,,Accepted legal move.
+5,792,26.400,accepted,Nc6,b8c6,78.542,78.542,b8 c6 g1 f3,b8 c6 g1 f3,b8c6,pass1_coarse,false,,Accepted legal move.
+6,946,31.533,accepted,g3,g2g3,34.141,34.141,g3 b8 g2 c6,g3 b8 g2 c6,g2g3,pass1_coarse,false,,Accepted legal move.
+7,1086,36.200,accepted,Bc5,f8c5,64.311,64.311,f8 c5 g3 g2,f8 c5 g3 g2,f8c5,pass2_refined,false,,Accepted legal move.
+8,1237,41.233,accepted,Bg2,f1g2,20.245,20.245,f8 g2 c5 f1,f8 g2 c5 f1,f1g2,pass2_refined,false,,Accepted legal move.
+9,1384,46.133,accepted,d6,d7d6,60.265,60.265,d6 d7 f1 g2,d6 d7 f1 g2,d7d6,pass2_refined,false,,Accepted legal move.
+10,1535,51.167,accepted,c3,c2c3,35.574,35.574,c3 d6 c2 d7,c3 d6 c2 d7,c2c3,pass2_refined,false,,Accepted legal move.
+11,1686,56.200,accepted,Bg4,c8g4,47.812,47.812,g4 c8 c3 c2,g4 c8 c3 c2,c8g4,pass2_refined,false,,Accepted legal move.
+12,1837,61.233,accepted,h3,h2h3,40.942,40.942,h2 h3 c8 g4,h2 h3 c8 g4,h2h3,pass2_refined,false,,Accepted legal move.
+13,1985,66.167,accepted,Be6,g4e6,46.065,37.276,e6 g4 h2 h3,e6 g4 h2 h3,g4e6 g4h3,pass2_refined,false,,Accepted legal move.
+14,2134,71.133,accepted,d3,d2d3,41.151,41.151,d2 d3 g4 e6,d2 d3 g4 e6,d2d3,pass1_coarse,false,,Accepted legal move.
+15,2286,76.200,accepted,f6,f7f6,51.611,51.611,f6 f7 d2 d3,f6 f7 d2 d3,f7f6,pass2_refined,false,,Accepted legal move.
+16,2442,81.400,accepted,Be3,c1e3,52.026,52.026,c1 e3 f6 f7,c1 e3 f6 f7,c1e3,pass1_coarse,false,,Accepted legal move.
+17,2585,86.167,accepted,Nge7,g8e7,56.736,56.736,e7 g8 c1 e3,e7 g8 c1 e3,g8e7,pass2_refined,false,,Accepted legal move.
+18,2736,91.200,accepted,Nbd2,b1d2,44.264,44.264,d2 b1 e7 g8,d2 b1 e7 g8,b1d2,pass2_refined,false,,Accepted legal move.
+19,2899,96.633,accepted,Bxe3,c5e3,68.187,68.187,c5 e3 d2 b1,c5 e3 d2 b1,c5e3,pass2_refined,false,,Accepted legal move.
+20,3080,102.667,accepted,Qxe3,e2e3,28.858,28.858,c5 e3 e2,c5 e3 e2,e2e3,pass1_coarse,false,,Accepted legal move.
+21,3234,107.800,accepted,O-O,e8g8,58.315,58.315,h8 f8 g8 e8 e3 e2,e8 f8 g8 h8,e8g8,pass1_coarse,false,,Accepted explicit castling pattern with valid castling rights.
+22,3366,112.200,accepted,g4,g3g4,34.923,34.923,g3 h8 f8 g4 e8 g8,g3 h8 f8 g4 e8 g8,g3g4,pass1_coarse,false,,Accepted legal move.
+23,3515,117.167,accepted,d5,d6d5,63.280,63.280,d6 d5 g3 g4,d6 d5 g3 g4,d6d5,pass2_refined,false,,Accepted legal move.
+24,3672,122.400,accepted,Nb3,d2b3,38.624,38.624,d2 d6 b3 d5,d2 d6 b3 d5,d2b3,pass2_refined,false,,Accepted legal move.
+25,3826,127.533,accepted,Qd6,d8d6,68.432,68.432,d8 d6 d2 b3,d8 d6 d2 b3,d8d6,pass2_refined,false,,Accepted legal move.
+26,3974,132.467,accepted,d4,d3d4,29.733,29.733,d4 d8 d3 d6,d4 d8 d3 d6,d3d4,pass2_refined,false,,Accepted legal move.
+27,4122,137.400,accepted,dxe4,d5e4,46.248,46.248,d5 e4 d4 d3,d5 e4 d4 d3,d5e4,pass2_refined,false,,Accepted legal move.
+28,4290,143.000,accepted,Qxe4,e3e4,61.144,61.144,e3 e4 d5,e3 e4 d5,e3e4,pass1_coarse,false,,Accepted legal move.
+29,4420,147.333,accepted,Bd5,e6d5,46.270,46.270,d5 e6 e3 e4,d5 e6 e3 e4,e6d5,pass2_refined,false,,Accepted legal move.
+30,4571,152.367,accepted,Qe3,e4e3,52.582,37.145,e3 e4 e6 d5,e3 e4 e6 d5,e4e3 e4d5,pass2_refined,false,,Accepted legal move.
+31,4725,157.500,accepted,exd4,e5d4,75.722,47.953,e5 d4 e3 e4,e5 d4 e3 e4,e5d4 e5e4,pass2_refined,false,,Accepted legal move.
+32,4879,162.633,accepted,Nbxd4,b3d4,29.073,29.073,d4 e5 b3,d4 e5 b3,b3d4,pass2_refined,false,,Accepted legal move.
+33,5030,167.667,accepted,Nxd4,c6d4,62.722,62.722,c6 d4 b3,c6 d4 b3,c6d4,pass2_refined,false,,Accepted legal move.
+34,5192,173.067,accepted,Qxd4,e3d4,62.193,62.193,e3 d4 c6,e3 d4 c6,e3d4,pass1_coarse,false,,Accepted legal move.
+35,5346,178.200,accepted,Nc6,e7c6,73.056,73.056,e7 c6 e3 d4,e7 c6 e3 d4,e7c6,pass1_coarse,false,,Accepted legal move.
+36,5480,182.667,accepted,Qd2,d4d2,56.992,56.992,d4 d2 e7 c6,d4 d2 e7 c6,d4d2,pass2_refined,false,,Accepted legal move.
+37,5632,187.733,accepted,Rfe8+,f8e8,60.018,60.018,f8 e8 d4 d2,f8 e8 d4 d2,f8e8,pass1_coarse,false,,Accepted legal move.
+38,5786,192.867,accepted,Kd1,e1d1,41.947,41.947,e1 f8 d1 e8,e1 f8 d1 e8,e1d1,pass1_coarse,false,,Accepted legal move.
+39,5940,198.000,accepted,Rad8,a8d8,52.059,52.059,d8 a8 e1 d1,d8 a8 e1 d1,a8d8,pass1_coarse,false,,Accepted legal move.
+40,6080,202.667,accepted,Kc1,d1c1,42.162,42.162,c1 d1 d8 a8,c1 d1 d8 a8,d1c1,pass2_refined,false,,Accepted legal move.
+41,6248,208.267,accepted,Qc5,d6c5,71.093,71.093,d6 c5 c1 d1,d6 c5 c1 d1,d6c5,pass1_coarse,false,,Accepted legal move.
+42,6378,212.600,accepted,Re1,h1e1,32.747,32.747,e1 d6 h1 c5,e1 d6 h1 c5,h1e1,pass2_refined,false,,Accepted legal move.
+43,6534,217.800,accepted,Rxe1+,e8e1,46.522,46.522,e8 e1 h1,e8 e1 h1,e8e1,pass1_coarse,false,,Accepted legal move.
+44,6680,222.667,accepted,Qxe1,d2e1,58.337,58.337,d2 e1 e8,d2 e1 e8,d2e1,pass2_refined,false,,Accepted legal move.
+45,6828,227.600,accepted,Nb4,c6b4,58.442,58.442,b4 c6 d2 e1,b4 c6 d2 e1,c6b4,pass2_refined,false,,Accepted legal move.
+46,6976,232.533,accepted,Qe3,e1e3,59.642,59.642,e1 e3 b4 c6,e1 e3 b4 c6,e1e3,pass2_refined,false,,Accepted legal move.
+47,7126,237.533,accepted,Bxf3,d5f3,46.039,46.039,f3 d5 e1 e3,f3 d5 e1 e3,d5f3,pass2_refined,false,,Accepted legal move.
+48,7277,242.567,accepted,Bxf3,g2f3,28.515,28.515,g2 f3 d5,g2 f3 d5,g2f3,pass2_refined,false,,Accepted legal move.
+49,7425,247.500,accepted,Qc4,c5c4,79.226,79.226,c5 c4 g2 f3,c5 c4 g2 f3,c5c4,pass2_refined,false,,Accepted legal move.
+50,7576,252.533,accepted,Be2,f3e2,26.909,26.909,c5 e2 f3 c4,c5 e2 f3 c4,f3e2,pass2_refined,false,,Accepted legal move.
+51,7744,258.133,accepted,Qc6,c4c6,66.126,47.009,c6 c4 f3 e2,c6 c4 f3 e2,c4c6 c4e2,pass1_coarse,false,,Accepted legal move.
+52,7878,262.600,accepted,Bf3,e2f3,35.154,17.952,f3 e2 c4 c6,f3 e2 c4 c6,e2f3 e2c4,pass2_refined,false,,Accepted legal move.
+53,8028,267.600,accepted,Qc4,c6c4,66.688,47.483,c4 c6 e2 f3,c4 c6 e2 f3,c6c4 c6f3,pass2_refined,false,,Accepted legal move.
+54,8179,272.633,accepted,Be2,f3e2,35.070,18.374,e2 f3 c6 c4,e2 f3 c6 c4,f3e2 f3c6,pass2_refined,false,,Accepted legal move.
+55,8338,277.933,accepted,Qc6,c4c6,66.270,47.245,c6 c4 f3 e2,c6 c4 f3 e2,c4c6 c4e2,pass1_coarse,false,,Accepted legal move.
+56,8472,282.400,accepted,Bf3,e2f3,34.981,17.890,f3 e2 c4 c6,f3 e2 c4 c6,e2f3 e2c4,pass2_refined,false,,Accepted legal move.

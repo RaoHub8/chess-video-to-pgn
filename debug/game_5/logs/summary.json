@@ -1,0 +1,13 @@
+{
+  "video": "game_5.mp4",
+  "board_detection_mode": "configured_crop",
+  "localization_confidence": 1.0,
+  "localization_reason": "configured crop",
+  "moves_detected": 45,
+  "legal_moves": 22,
+  "unresolved_count": 23,
+  "castling_count": 0,
+  "promotion_count": 0,
+  "repair_pass_resolutions": 0,
+  "processing_time_seconds": 291.454
+}

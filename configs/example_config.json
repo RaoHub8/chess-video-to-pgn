@@ -1,0 +1,37 @@
+{
+  "defaults": {
+    "crop": {
+      "x": 0,
+      "y": 541,
+      "width": 720,
+      "height": 719
+    },
+    "white_bottom": true,
+    "sample_interval_seconds": 0.75,
+    "coarse_frame_stride": null,
+    "refine_frame_stride": 3,
+    "refine_window_seconds": 1.25,
+    "repair_window_seconds": 2.0,
+    "max_repair_splits": 8,
+    "stable_frames_required": 2,
+    "change_threshold": 8.0,
+    "threshold_multipliers": [2.5, 3.0, 3.5, 4.0],
+    "auto_localization_output_size": 720,
+    "auto_localization_min_confidence": 0.45,
+    "stable_grid": true,
+    "min_changed_squares": 2,
+    "confidence_margin": 8.0,
+    "min_move_score": 6.0,
+    "debug_sample_stride": 20
+  },
+  "videos": {
+    "game_1.mp4": {
+      "crop": {
+        "x": 0,
+        "y": 541,
+        "width": 720,
+        "height": 719
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+.venv/
+venv/
+env/
+
+.ipynb_checkpoints/
+
+# Raw input videos are large and close to GitHub file-size limits.
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.m4v
+
+# Scratch/alternate runs. Keep final outputs/, debug/, and demo/.
+outputs_auto/
+debug_auto/
+outputs_verify/
+debug_verify/
+
+# Local OS/editor noise.
+.DS_Store
+Thumbs.db
